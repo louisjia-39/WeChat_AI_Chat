@@ -1,0 +1,2 @@
+wechaty~=0.10.7
+requests~=2.32.3
